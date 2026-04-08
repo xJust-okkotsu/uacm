@@ -1,0 +1,22 @@
+.contenedor{
+    display: grid;
+    place-items: center;
+    /* grid-template-columns: repeat(3, 1fr); */
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    /* grid-template-rows: 1fr 1fr 1fr ; */
+    gap: 25px;
+}
+img{
+    /* width: 150px; */
+    /* height: auto; */
+    border: 2px solid rgb(93, 204, 248);
+    border-radius: 10px;
+    box-shadow: 0 0 0 5px rgb(245, 180, 118);
+    transition: transform 0.3s ease;
+    opacity: 1;
+}
+img:hover{
+    transition: transform 0.3s ease;
+    transform: scale(1.05);
+    opacity: 1 ;
+}

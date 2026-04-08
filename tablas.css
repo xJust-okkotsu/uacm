@@ -1,0 +1,26 @@
+table, tr, td{
+    border: 1px solid blue ;
+}
+h1{
+    letter-spacing: 5px;
+    font-size: 44px;
+    font-family: cursive;
+}
+span:nth-child(1){
+        color: aqua;
+}
+span:nth-child(2){
+        color: rgb(243, 239, 17);
+}
+span:nth-child(3){
+        color: rgba(218, 87, 11, 0.685);
+}
+span:nth-child(4){
+        color: rgba(204, 30, 248, 0.507);
+}
+tr:nth-child(odd){ /*odd=impares even=impares*/
+    background-color: rgba(245, 234, 133, 0.719);
+}
+tr:nth-child(even){ /*odd=impares even=impares*/
+    background-color: rgba(243, 133, 238, 0.842);
+}
